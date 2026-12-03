@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "return_audit"
+version = "0.1.0"
+description = "Data-quality audit for e-commerce return records"
+requires-python = ">=3.9"
+dependencies = ["pandas"]
+
+[tool.setuptools]
+packages = ["return_audit"]
